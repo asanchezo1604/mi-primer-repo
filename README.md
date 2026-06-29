@@ -9,7 +9,7 @@ Este proyecto es una demostracion de como usar Git y GitHub para colaborar en pr
 ## Caracteristicas
 
 - Control de versiones con Git
-- Colaboracion mediante Pull Requets
+- Colaboracion mediante Pull Requests
 - Historial claro de cambios
 
 ## Como empezar
